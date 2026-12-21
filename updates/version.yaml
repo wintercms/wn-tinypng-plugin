@@ -5,3 +5,4 @@
 "1.0.5": "Include the link to the actual image that was submitted to TinyPNG in the error log"
 "2.0.0": "Rebrand to Winter.TinyPNG"
 "2.1.0": "Automatically replaces LukeTowers.TinyPNG (<= v1.0.5) when installed. Updated the README to refer to Winter CMS instead of October CMS."
+"2.1.1": "Allow composer/installers ^2.4, which fixes the GHSA-cq4x-wmwc-7frq path traversal advisory that makes Composer block the 1.x versions."
